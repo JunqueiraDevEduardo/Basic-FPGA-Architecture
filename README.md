@@ -1,3 +1,4 @@
+
 # Basic FPGA Architecture
 
 Study notes for a digital hardware project about FPGA architecture.
@@ -65,3 +66,9 @@ configured logic: LUTs and registers implement computation and state, routing
 connects those elements, I/O blocks bridge the design to the board, and
 dedicated memory, DSP, and clock resources support specialized needs. Consult
 the target device's documentation for implementation-specific details.
+=======
+# Basic-FPGA-Architecture
+Study in Digital hardware Project about FPGA
+
+# YouTube : https://youtu.be/19HvzdNdpbc?si=Tc78A3BZ3gFB3aGw
+
